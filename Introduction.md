@@ -27,5 +27,5 @@ quirements and preferences for a tutor. Through our user-friendly search functio
 find tutors based on subjects, qualifications, locations, and availability.
 
 # Risk Definition
-The performance of our project depends on computing power Server .If the server gets slow down then the
+The performance of our project depends on computing power Server. If the server gets slow down then the
 system may be collapsed. To solve this problem we will use several backup servers.
