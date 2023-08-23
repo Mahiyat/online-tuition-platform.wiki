@@ -1,1 +1,2 @@
-Welcome to the Online_Tuition_Platform wiki!
+# Online Tuition Platform
+[SRS documentation](https://github.com/Mahiyat/online-tuition-platform/wiki/Introduction)
