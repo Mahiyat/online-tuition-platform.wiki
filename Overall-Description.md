@@ -27,4 +27,56 @@ a stable and well-supported environment for hosting the web application.
   * Cancel Tuition Request: Withdraw from a tuition request if needed.
   * Rate and Review Tuition: Provide feedback on their tuition experience
 
+## Guardian
+* Characteristics
+  * Parents or individuals seeking tutoring services.
+* Roles
+  * Search for Tutors: Seek tutors that fulfill specific requirements.
+  * Request for Tutors: Create requests for tutors with particular qualifications.
+  * View Interested Tutors: Access the list of tutors interested in their tuition offers.
+  * Cancel Tuition Request: Withdraw tuition requests as needed.
+  * Rate and Review Tutors: Provide feedback on the performance of selected tutors.
 
+## Admin
+* Characteristics
+  * Platform administrators responsible for system management.
+  * Monitor and ensure platform integrity.
+* Roles
+  * Verify Tutors: Validate tutor profiles to prevent fraud registrations.
+  * Review Applications: Assess tutor applications for qualifications and authenticity.
+  * Cancel Requests: Cancel applications or requests based on responses from tutors and guardians.
+  * Remove Users: Remove users based on reported incidents or provided information.
+  * Post Tuition: Post tuitions on behalf of guardians to improve their tutor finding process.
+
+# User Needs
+
+# Constraints
+This section outlines the various constraints that need to be considered during the development and operation
+of the system. These constraints define limitations or requirements that influence the design, functionality,
+and deployment of the application.
+
+## Technical constraints
+The system must be compatible with the latest versions of commonly used web browsers such as Google
+Chrome, Microsoft Edge, Safari.
+
+## Budget Constraints
+The development of the system must adhere to the allocated budget of BDT X. This budget includes expenses
+related to software licenses, development tools, and personnel costs.
+
+## Resource constraints
+The system will be hosted on a cloud-based server with allocated resources of X CPU cores, Y GB of RAM,
+and Z GB of storage. The development team must optimize code and configurations to ensure efficient resource
+utilization within these limits.
+
+# Assumptions
+## Stable Internet Connection
+It is assumed that users accessing the system will have a stable internet connection with reasonable bandwidth.
+
+## Responsive Design
+It is assumed that the system will incorporate responsive design principles to ensure proper rendering and
+usability across various screen sizes and devices, including desktops, tablets, and smartphones.
+
+## Third-Party API Availability
+It is assumed that the external APIs (e.g. Bkash) used for data integration will be available and operational
+during the application’s usage. Contingency plans will be devised in case of API unavailability or changes that
+impact integration.
