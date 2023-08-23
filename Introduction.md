@@ -22,8 +22,7 @@ showcase their skills, qualifications, and preferred tutoring locations. With ju
 a comprehensive profile that highlights their expertise and attracts potential guardians seeking their services.
 Besides they can search the available tuition based on their preference easily apply for the preferable tuition
 offers.
-For guardians, our platform provides a user-friendly registration system that allows them to share their re-
-quirements and preferences for a tutor. Through our user-friendly search functionality, guardians can easily
+For guardians, our platform provides a user-friendly registration system that allows them to share their requirements and preferences for a tutor. Through our user-friendly search functionality, guardians can easily
 find tutors based on subjects, qualifications, locations, and availability.
 
 # Risk Definition
